@@ -223,11 +223,9 @@ public class EditPreferenceBottomSheet extends BottomSheetDialogFragment {
                 sheetDialog.getWindow().setSoftInputMode(
                         WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE);
             }
-            final android.util.DisplayMetrics dm = getResources().getDisplayMetrics();
             final int sbId = getResources().getIdentifier(
                     "status_bar_height", "dimen", "android");
-            final int topGap = (sbId > 0 ? getResources().getDimensionPixelSize(sbId) : 0)
-                    + (int) (48 * dm.density);
+            final int topGap = sbId > 0 ? getResources().getDimensionPixelSize(sbId) : 0;
             final View rootView = getView();
             if (rootView != null && rootView.getLayoutParams() != null) {
                 rootView.getLayoutParams().height = ViewGroup.LayoutParams.MATCH_PARENT;

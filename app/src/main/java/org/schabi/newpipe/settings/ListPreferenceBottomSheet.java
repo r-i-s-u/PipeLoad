@@ -124,7 +124,7 @@ public class ListPreferenceBottomSheet extends BottomSheetDialogFragment {
             final int sbId = getResources().getIdentifier(
                     "status_bar_height", "dimen", "android");
             final int sbH = sbId > 0 ? getResources().getDimensionPixelSize(sbId) : 0;
-            final int sheetH = dm.heightPixels - sbH - (int) (48 * dm.density);
+            final int sheetH = dm.heightPixels - sbH;
             if (sheet != null && sheet.getLayoutParams() != null) {
                 sheet.getLayoutParams().height = sheetH;
                 sheet.requestLayout();
